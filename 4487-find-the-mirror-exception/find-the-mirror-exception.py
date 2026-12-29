@@ -7,12 +7,7 @@ class Solution:
         return rev            
     def findMirrorException(self, nums: list[int]) -> int:
         st = set(nums)
-        for i in nums:
+        for i in st:
             if self.mirror(i) not in st:
                 return i
         return -1
-    
-           
-
-    
-        
