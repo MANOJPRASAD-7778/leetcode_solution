@@ -9,10 +9,8 @@ class Solution:
         r=[]
         for key,value in f.items():
             if value==1:
-                r.append(key)
-        print(r)    
+                r.append(key)  
 
         if k>len(r):
             return ""      
-        else:
-            return r[k-1]    
+        return r[k-1]    
